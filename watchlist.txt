@@ -1,0 +1,3 @@
+AAPL
+GOO
+MSFT
